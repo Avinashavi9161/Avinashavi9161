@@ -53,9 +53,9 @@ const avinash = {
 | Project | Description | Tech |
 |--------|-------------|------|
 | [**taskflow**](https://github.com/Avinashavi9161/taskflow) | Full-stack task management system with JWT auth | Next.js, Node.js, Prisma |
-| [**WeatherSphere**](https://github.com/Avinashavi9161/WeatherSphere) | Real-time weather info for any city | JavaScript |
-| [**TastyNest**](https://github.com/Avinashavi9161/TastyNest) | Recipe finder by ingredient | CSS, JavaScript |
+| [**netflix-deploy**](https://github.com/Avinashavi9161/netflix-deploy) | Netflix-inspired streaming UI clone | TypeScript |
 | [**Pathfinding Visualizer**](https://github.com/Avinashavi9161/Pathfinding_Visualizer) | Visual algorithm explorer | TypeScript |
+| [**TastyNest**](https://github.com/Avinashavi9161/TastyNest) | Recipe finder by ingredient | CSS, JavaScript |
 
 ---
 
